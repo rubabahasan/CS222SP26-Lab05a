@@ -13,7 +13,7 @@ Originally written by Dr. Chris Bourke. Instructions were condensed by Dr. Sarah
 
 The department of Math and Computer Science at SMC is expanding the CS program to graduate students as well. However, their codebase for representing students and courses is out of date. Your job is to make changes to the existing code to get it parameterized and working.
 
-1. Clone this lab from Github. Use this link: <git@github.com:rubabahasan/CS222SP26-Lab05a.git> Refer to Lab 1 if you need a refresher for how to do so. REMEMBER: when importing, name your folder `firstnameLIpartnerLI-CS222-Lab-05a`
+1. Clone this lab from Github. Use this link: <https://github.com/rubabahasan/CS222SP26-Lab05a.git> Refer to Lab 1 if you need a refresher for how to do so. REMEMBER: when importing, name your folder `firstnameLIpartnerLI-CS222-Lab-05a`
 
 2. Examine each of the 7 class and discuss with your partner what they represent. Describe how each class should interact with the others. *For example*: "A `Droid` is NOT a `Student`, and should not be enrolled in a `Section` of a `Course`. 
 
